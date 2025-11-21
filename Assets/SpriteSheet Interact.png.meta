@@ -1,43 +1,31 @@
 fileFormatVersion: 2
-guid: 0fadd3a70b90a0b47b5a8ecab0d8984c
+guid: 89bfb7c439bb7c64e981ba0d55698097
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -4558814347478444400
-    second: SpriteSheet Walkcycle_0
+      213: -6535504392885880680
+    second: SpriteSheet Interact_0
   - first:
-      213: -7709812687016206005
-    second: SpriteSheet Walkcycle_1
+      213: -7345599259469974087
+    second: SpriteSheet Interact_1
   - first:
-      213: -3252339797806053652
-    second: SpriteSheet Walkcycle_2
+      213: 5790970451481033129
+    second: SpriteSheet Interact_2
   - first:
-      213: 6420844359133171074
-    second: SpriteSheet Walkcycle_3
+      213: -7892013639178552388
+    second: SpriteSheet Interact_3
   - first:
-      213: 3115696987211107981
-    second: SpriteSheet Walkcycle_4
+      213: 233948889321890698
+    second: SpriteSheet Interact_4
   - first:
-      213: 651965507347851767
-    second: SpriteSheet Walkcycle_5
+      213: -1266081354919287650
+    second: SpriteSheet Interact_5
   - first:
-      213: -3911662130202889585
-    second: SpriteSheet Walkcycle_6
+      213: -6410711447462969418
+    second: SpriteSheet Interact_6
   - first:
-      213: -1081669186780758362
-    second: SpriteSheet Walkcycle_7
-  - first:
-      213: 6463266624701875933
-    second: SpriteSheet Walkcycle_8
-  - first:
-      213: -2044433473907015050
-    second: SpriteSheet Walkcycle_9
-  - first:
-      213: 8701062677593219638
-    second: SpriteSheet Walkcycle_10
-  - first:
-      213: 8570566766321780767
-    second: SpriteSheet Walkcycle_11
+      213: 4636509589381192353
+    second: SpriteSheet Interact_7
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -133,13 +121,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: SpriteSheet Walkcycle_0
+      name: SpriteSheet Interact_0
       rect:
         serializedVersion: 2
-        x: 408
-        y: 2493
-        width: 236
-        height: 377
+        x: 281
+        y: 2599
+        width: 334
+        height: 453
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -148,20 +136,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 096d79d2186dbb0c0800000000000000
-      internalID: -4558814347478444400
+      spriteID: 898380a91693d45a0800000000000000
+      internalID: -6535504392885880680
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SpriteSheet Walkcycle_1
+      name: SpriteSheet Interact_1
       rect:
         serializedVersion: 2
-        x: 1492
-        y: 2483
-        width: 232
-        height: 384
+        x: 1368
+        y: 2580
+        width: 316
+        height: 488
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -170,20 +158,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: b416991a53e310590800000000000000
-      internalID: -7709812687016206005
+      spriteID: 9b57be464603f0a90800000000000000
+      internalID: -7345599259469974087
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SpriteSheet Walkcycle_2
+      name: SpriteSheet Interact_2
       rect:
         serializedVersion: 2
-        x: 2554
-        y: 2468
-        width: 277
-        height: 366
+        x: 2441
+        y: 2583
+        width: 314
+        height: 503
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -192,20 +180,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: ce687ee7f2e5dd2d0800000000000000
-      internalID: -3252339797806053652
+      spriteID: 9a97f4991f8ad5050800000000000000
+      internalID: 5790970451481033129
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SpriteSheet Walkcycle_3
+      name: SpriteSheet Interact_3
       rect:
         serializedVersion: 2
-        x: 3649
-        y: 2476
-        width: 244
-        height: 380
+        x: 322
+        y: 1513
+        width: 266
+        height: 505
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -214,20 +202,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 28d0430fceb6b1950800000000000000
-      internalID: 6420844359133171074
+      spriteID: cbb793aa86fe97290800000000000000
+      internalID: -7892013639178552388
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SpriteSheet Walkcycle_4
+      name: SpriteSheet Interact_4
       rect:
         serializedVersion: 2
-        x: 409
-        y: 1433
-        width: 274
-        height: 379
+        x: 1406
+        y: 1633
+        width: 305
+        height: 458
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -236,20 +224,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: d8e0976f6ed2d3b20800000000000000
-      internalID: 3115696987211107981
+      spriteID: a83e0ab76472f3300800000000000000
+      internalID: 233948889321890698
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SpriteSheet Walkcycle_5
+      name: SpriteSheet Interact_5
       rect:
         serializedVersion: 2
-        x: 1487
-        y: 1421
-        width: 260
-        height: 368
+        x: 2448
+        y: 1554
+        width: 375
+        height: 521
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -258,20 +246,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 7f9a647bc2f3c0900800000000000000
-      internalID: 651965507347851767
+      spriteID: e946a4737b9fd6ee0800000000000000
+      internalID: -1266081354919287650
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SpriteSheet Walkcycle_6
+      name: SpriteSheet Interact_6
       rect:
         serializedVersion: 2
-        x: 2568
-        y: 1417
-        width: 219
-        height: 372
+        x: 282
+        y: 455
+        width: 372
+        height: 506
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -280,20 +268,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: f82b8e7740cf6b9c0800000000000000
-      internalID: -3911662130202889585
+      spriteID: 6bf707867e39807a0800000000000000
+      internalID: -6410711447462969418
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SpriteSheet Walkcycle_7
+      name: SpriteSheet Interact_7
       rect:
         serializedVersion: 2
-        x: 3652
-        y: 1413
-        width: 220
-        height: 374
+        x: 1352
+        y: 437
+        width: 348
+        height: 510
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -302,96 +290,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 6ae72750b932df0f0800000000000000
-      internalID: -1081669186780758362
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: SpriteSheet Walkcycle_8
-      rect:
-        serializedVersion: 2
-        x: 394
-        y: 331
-        width: 278
-        height: 339
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: dd64ef550c222b950800000000000000
-      internalID: 6463266624701875933
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: SpriteSheet Walkcycle_9
-      rect:
-        serializedVersion: 2
-        x: 1489
-        y: 357
-        width: 237
-        height: 338
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 672cadc5696b0a3e0800000000000000
-      internalID: -2044433473907015050
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: SpriteSheet Walkcycle_10
-      rect:
-        serializedVersion: 2
-        x: 2569
-        y: 337
-        width: 262
-        height: 392
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6326a52b76260c870800000000000000
-      internalID: 8701062677593219638
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: SpriteSheet Walkcycle_11
-      rect:
-        serializedVersion: 2
-        x: 3647
-        y: 336
-        width: 260
-        height: 373
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f18c06ea015c0f670800000000000000
-      internalID: 8570566766321780767
+      spriteID: 1aa12c008e0385040800000000000000
+      internalID: 4636509589381192353
       vertices: []
       indices: 
       edges: []
@@ -400,7 +300,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: d1ba16ef07eff5841925b640151039a5
     internalID: 0
     vertices: []
     indices: 
@@ -410,18 +310,14 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      SpriteSheet Walkcycle_0: -4558814347478444400
-      SpriteSheet Walkcycle_1: -7709812687016206005
-      SpriteSheet Walkcycle_10: 8701062677593219638
-      SpriteSheet Walkcycle_11: 8570566766321780767
-      SpriteSheet Walkcycle_2: -3252339797806053652
-      SpriteSheet Walkcycle_3: 6420844359133171074
-      SpriteSheet Walkcycle_4: 3115696987211107981
-      SpriteSheet Walkcycle_5: 651965507347851767
-      SpriteSheet Walkcycle_6: -3911662130202889585
-      SpriteSheet Walkcycle_7: -1081669186780758362
-      SpriteSheet Walkcycle_8: 6463266624701875933
-      SpriteSheet Walkcycle_9: -2044433473907015050
+      SpriteSheet Interact_0: -6535504392885880680
+      SpriteSheet Interact_1: -7345599259469974087
+      SpriteSheet Interact_2: 5790970451481033129
+      SpriteSheet Interact_3: -7892013639178552388
+      SpriteSheet Interact_4: 233948889321890698
+      SpriteSheet Interact_5: -1266081354919287650
+      SpriteSheet Interact_6: -6410711447462969418
+      SpriteSheet Interact_7: 4636509589381192353
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

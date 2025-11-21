@@ -1,31 +1,10 @@
 fileFormatVersion: 2
-guid: 993bcd5f47c737e4f99c58eae167f693
+guid: ca3e1ef6b98e6454196d5dfaa6a6dfbe
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -6532856507979457764
-    second: SpriteSheet Idle_0
-  - first:
-      213: 4137701698741028502
-    second: SpriteSheet Idle_1
-  - first:
-      213: -8618435394636465665
-    second: SpriteSheet Idle_2
-  - first:
-      213: 6500155425872615124
-    second: SpriteSheet Idle_3
-  - first:
-      213: -8561012224993985076
-    second: SpriteSheet Idle_4
-  - first:
-      213: 3317567327857947064
-    second: SpriteSheet Idle_5
-  - first:
-      213: 1571903607147603856
-    second: SpriteSheet Idle_6
-  - first:
-      213: -3118043402384371477
-    second: SpriteSheet Idle_7
+      213: -9011421248779639939
+    second: "Tileset [\xE5terskapat]_0"
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -121,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: SpriteSheet Idle_0
+      name: "Tileset [\xE5terskapat]_0"
       rect:
         serializedVersion: 2
-        x: 303
-        y: 2588
-        width: 318
-        height: 496
+        x: 0
+        y: 1338
+        width: 668
+        height: 669
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -136,162 +115,184 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: c1b19495e91a655a0800000000000000
-      internalID: -6532856507979457764
+      spriteID: d7325196e1001f280800000000000000
+      internalID: -9011421248779639939
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SpriteSheet Idle_1
+      name: "Tileset [\xE5terskapat]_1"
       rect:
         serializedVersion: 2
-        x: 1389
-        y: 2591
-        width: 319
-        height: 484
+        x: 668
+        y: 1338
+        width: 668
+        height: 669
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6964df3c5c11c6930800000000000000
-      internalID: 4137701698741028502
+      spriteID: b7164af9a6399fe48a4a7a3c61c195fe
+      internalID: -919286733
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SpriteSheet Idle_2
+      name: "Tileset [\xE5terskapat]_2"
       rect:
         serializedVersion: 2
-        x: 2472
-        y: 2590
-        width: 314
-        height: 466
+        x: 1336
+        y: 1338
+        width: 668
+        height: 669
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ff93a07cbaa256880800000000000000
-      internalID: -8618435394636465665
+      spriteID: 7d93d381156ca8e4dbd28618bbc472e7
+      internalID: 1800013368
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SpriteSheet Idle_3
+      name: "Tileset [\xE5terskapat]_3"
       rect:
         serializedVersion: 2
-        x: 302
-        y: 1511
-        width: 323
-        height: 458
+        x: 0
+        y: 669
+        width: 668
+        height: 669
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4d617f7abe0353a50800000000000000
-      internalID: 6500155425872615124
+      spriteID: c91754d7c4ccb434db947e2727e85485
+      internalID: 1067449355
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SpriteSheet Idle_4
+      name: "Tileset [\xE5terskapat]_4"
       rect:
         serializedVersion: 2
-        x: 1380
-        y: 1509
-        width: 302
-        height: 464
+        x: 668
+        y: 669
+        width: 668
+        height: 669
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ccdf4735dbc213980800000000000000
-      internalID: -8561012224993985076
+      spriteID: 26452a7f323a03c4f8722d3b5ef69ef1
+      internalID: 265485671
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SpriteSheet Idle_5
+      name: "Tileset [\xE5terskapat]_5"
       rect:
         serializedVersion: 2
-        x: 2463
-        y: 1507
-        width: 311
-        height: 465
+        x: 1336
+        y: 669
+        width: 668
+        height: 669
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8b13a6f48ed5a0e20800000000000000
-      internalID: 3317567327857947064
+      spriteID: 227e2a605b4c7ba43aa2c719dc7c90f8
+      internalID: 1759056045
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SpriteSheet Idle_6
+      name: "Tileset [\xE5terskapat]_6"
       rect:
         serializedVersion: 2
-        x: 308
-        y: 427
-        width: 308
-        height: 481
+        x: 0
+        y: 0
+        width: 668
+        height: 669
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 097203d900680d510800000000000000
-      internalID: 1571903607147603856
+      spriteID: 29005f776da44964b97ffe84a197ae6f
+      internalID: 1948890801
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SpriteSheet Idle_7
+      name: "Tileset [\xE5terskapat]_7"
       rect:
         serializedVersion: 2
-        x: 1387
-        y: 428
-        width: 304
-        height: 494
+        x: 668
+        y: 0
+        width: 668
+        height: 669
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: be011aeab0c7ab4d0800000000000000
-      internalID: -3118043402384371477
+      spriteID: f4dba9a8eca79814281531fed06473b5
+      internalID: 773301090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Tileset [\xE5terskapat]_8"
+      rect:
+        serializedVersion: 2
+        x: 1336
+        y: 0
+        width: 668
+        height: 669
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d60b926cb408e2f42b6fed7da628971f
+      internalID: -519265630
       vertices: []
       indices: 
       edges: []
@@ -300,7 +301,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 215ae97b76538dc4d85e74a6edfff692
     internalID: 0
     vertices: []
     indices: 
@@ -310,14 +311,15 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      SpriteSheet Idle_0: -6532856507979457764
-      SpriteSheet Idle_1: 4137701698741028502
-      SpriteSheet Idle_2: -8618435394636465665
-      SpriteSheet Idle_3: 6500155425872615124
-      SpriteSheet Idle_4: -8561012224993985076
-      SpriteSheet Idle_5: 3317567327857947064
-      SpriteSheet Idle_6: 1571903607147603856
-      SpriteSheet Idle_7: -3118043402384371477
+      "Tileset [\xE5terskapat]_0": -9011421248779639939
+      "Tileset [\xE5terskapat]_1": -919286733
+      "Tileset [\xE5terskapat]_2": 1800013368
+      "Tileset [\xE5terskapat]_3": 1067449355
+      "Tileset [\xE5terskapat]_4": 265485671
+      "Tileset [\xE5terskapat]_5": 1759056045
+      "Tileset [\xE5terskapat]_6": 1948890801
+      "Tileset [\xE5terskapat]_7": 773301090
+      "Tileset [\xE5terskapat]_8": -519265630
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
